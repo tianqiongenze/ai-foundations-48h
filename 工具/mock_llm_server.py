@@ -24,7 +24,7 @@ import sys
 from litestar import Litestar, Request, get, post
 
 KB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                       "..", "..", "data", "knowledge_base.json")
+                       "..", "data", "knowledge_base.json")
 if not os.path.exists(KB_PATH):
     KB_PATH = os.path.join("data", "knowledge_base.json")
 
