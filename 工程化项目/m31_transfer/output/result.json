@@ -9,7 +9,7 @@
   "style_engine": "pycodestyle（PEP8 官方参考实现）",
   "resnet_probe": {
     "torchvision": "0.29.0",
-    "cache_dir": "/Users/joelgong/.cache/torch/hub/checkpoints",
+    "cache_dir": "~/.cache/torch/hub/checkpoints",
     "cached": "resnet18-f37072fd.pth",
     "note": "本地缓存已有 resnet18-f37072fd.pth → 真·ResNet 通道启用（直接读本地文件，零网络）"
   },
@@ -29,7 +29,7 @@
   "image_best_acc": 1.0,
   "aug_gain_frozen": -0.005,
   "aug_gain_finetune": 0.485,
-  "curves_png": "/Users/joelgong/PycharmProjects/ai-course-teaching-resources/05-AI应用基础48课时版/工程化项目/m31_transfer/output/training_curves.png",
+  "curves_png": "./工程化项目/m31_transfer/output/training_curves.png",
   "tiers": {
     "tiers": [
       {

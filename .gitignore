@@ -11,3 +11,4 @@ venv/
 
 # 97号轮：终端截图可由 capture97.py + render97.py 重跑再生，且已内嵌进各 deck
 工具/ppt97/evidence/*/shot_*.png
+.mimosa/

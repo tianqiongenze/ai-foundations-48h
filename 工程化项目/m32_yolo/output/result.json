@@ -136,7 +136,7 @@
   "ultralytics": "ultralytics MISS（本机未安装）→ 确定性兜底：自研滑窗CV检测器 core.detect_all，mAP 全部由该通道 IoU 匹配实测计算",
   "onnx": {
     "available": true,
-    "model": "/Users/joelgong/PycharmProjects/ai-course-teaching-resources/05-AI应用基础48课时版/data/weights/yolov8n.onnx",
+    "model": "./data/weights/yolov8n.onnx",
     "max_conf": 0.1119,
     "boxes_over_thr": 0,
     "fps": 3.79,
@@ -144,7 +144,7 @@
     "note": "COCO 80 类无'工业缺陷'类：合成缺陷上实测最大置信度见本行，过阈(0.25)框数=0——YOLO 通道对合成缺陷不可用是实测结论，非猜测"
   },
   "annotated": [
-    "/Users/joelgong/PycharmProjects/ai-course-teaching-resources/05-AI应用基础48课时版/工程化项目/m32_yolo/output/annotated_scene1.png",
-    "/Users/joelgong/PycharmProjects/ai-course-teaching-resources/05-AI应用基础48课时版/工程化项目/m32_yolo/output/annotated_scene2.png"
+    "./工程化项目/m32_yolo/output/annotated_scene1.png",
+    "./工程化项目/m32_yolo/output/annotated_scene2.png"
   ]
 }

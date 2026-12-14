@@ -110,7 +110,7 @@
     "val_rising": true,
     "verdict": "疑似过拟合：val 损失后期回升且 train-val gap=0.630（上 Dropout/早停驯服它）"
   },
-  "png": "/Users/joelgong/PycharmProjects/ai-course-teaching-resources/05-AI应用基础48课时版/工程化项目/m23a_mlp/output/learning_curve.png",
+  "png": "./工程化项目/m23a_mlp/output/learning_curve.png",
   "png_bytes": 48810,
   "acc_best": 0.9467,
   "gates": {

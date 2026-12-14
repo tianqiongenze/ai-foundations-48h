@@ -47,7 +47,7 @@ B 线口径：gap 取末段 1/4 均值差，「收窄且指标不降」按工单
 
 [学习/残差损失曲线图（良好C「图完整」）]
 ----------------------------------------------------------------
-PNG: /Users/joelgong/PycharmProjects/ai-course-teaching-resources/05-AI应用基础48课时版/工程化项目/m23a_mlp/output/learning_curve.png（实测 48810B，完整下限 1000B）→ 图完整
+PNG: ./工程化项目/m23a_mlp/output/learning_curve.png（实测 48810B，完整下限 1000B）→ 图完整
 曲线数据：40 epochs，残差损失末值 0.6339（绘图臂 Dropout 0.1）
 
 [验收档位判定（实测）]
